@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orane Admissions | Enquiry Desk</title>
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" type="module"></script>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">O</span><div><strong>Orane Admissions</strong><small>Student enquiry workspace</small></div></div><span class="demo">Academic demo · use fictional records</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">ADMISSIONS DESK</p><h1>Student enquiries</h1><p>Track course interest, schedule follow-ups and manage admissions.</p></div><button id="add" class="primary" type="button">+ New enquiry</button></section>
+<section class="stats" aria-label="Enquiry totals">
+<div><span>Total enquiries</span><strong id="total">—</strong></div>
+<div><span>New enquiries</span><strong id="new">—</strong></div>
+<div><span>Follow-ups due</span><strong id="due">—</strong></div>
+<div><span>Admitted</span><strong id="admitted">—</strong></div>
+</section>
+<section class="panel" aria-labelledby="list-title">
+<div class="toolbar"><h2 id="list-title">Enquiry register</h2><div class="filters"><input id="search" aria-label="Search enquiries" type="search" placeholder="Search name or course"><select id="filter" aria-label="Filter by status"><option value="">All statuses</option></select></div></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">Student</th><th scope="col">Course</th><th scope="col">Status</th><th scope="col">Follow-up</th><th scope="col">Action</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="message" role="status">Loading enquiries…</p>
+</section>
+</main>
+<dialog id="editor" aria-labelledby="editor-title">
+<form id="enquiry-form">
+<h2 id="editor-title">New enquiry</h2>
+<label>Student name<input name="name" required maxlength="80" placeholder="Fictional student name"></label>
+<div class="form-grid"><label>Course<select name="course" required></select></label><label>Status<select name="stage" required></select></label></div>
+<label>Follow-up date<input type="date" name="followup"></label>
+<label>Notes<textarea name="notes" maxlength="500" rows="3"></textarea></label>
+<p id="error" role="alert"></p>
+<div class="actions"><button id="remove" class="danger" type="button" hidden>Delete</button><button id="cancel" type="button">Cancel</button><button class="primary" type="submit">Save enquiry</button></div>
+</form>
+</dialog>
+</body></html>
